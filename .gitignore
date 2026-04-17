@@ -1,0 +1,28 @@
+# Nextflow runtime
+work/
+.nextflow/
+.nextflow.log*
+
+# Pipeline outputs
+results/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Large sequence / alignment files (adjust if you want to version some of them)
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.bam
+*.sam
+*.cram
+*.daa
+
+# Keep project inputs versioned only if they are small and intentional
+# projects/*/data/

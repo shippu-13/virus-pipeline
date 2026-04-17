@@ -1,0 +1,3 @@
+sample_id,mode,data_type,path_1,path_2
+ortho_contigs_01,contig,fasta,projects/orthoreovirus/data/contigs/contig_01.fasta,
+ortho_contigs_02,contig,fasta,projects/orthoreovirus/data/contigs/contig_02.fasta,

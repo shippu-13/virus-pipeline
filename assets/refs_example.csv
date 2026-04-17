@@ -1,0 +1,4 @@
+ref_id,virus_name,target_name,target_type,fasta_path
+PRV3_L1_ref,Piscine orthoreovirus 3,L1,segment,projects/orthoreovirus/data/refs/PRV3_L1_ref.fasta
+PRV3_M2_ref,Piscine orthoreovirus 3,M2,segment,projects/orthoreovirus/data/refs/PRV3_M2_ref.fasta
+PRV3_S1_ref,Piscine orthoreovirus 3,S1,segment,projects/orthoreovirus/data/refs/PRV3_S1_ref.fasta
